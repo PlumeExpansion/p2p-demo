@@ -1,26 +1,27 @@
 <!DOCTYPE html>
-<head land="en">
+<html lang="en">
+<head>
 	<meta charset="UTF-8">
-	<title>P2P Demo</title>
-	<link rel="stylesheet" href="./style.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>P2P 3D Game</title>
+	<link rel="stylesheet" href="./assets/css/style.css">
 
 	<script type="importmap">
 	{
 		"imports": {
-			"three": "https://cdn.jsdelivr.net/npm/three@0.185.1/build/three.module.js",
-			"three/addons/": "https://cdn.jsdelivr.net/npm/three@0.185.1/examples/jsm/",
-			"peerjs": "https://esm.sh/peerjs@1.5.5"
+			"three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+			"peerjs": "https://esm.sh/peerjs@1.5.4?bundle"
 		}
 	}
 	</script>
-
-	<script type="module" src="game.js"></script>
+	<script type="module" src="./src/main.js" defer></script>
 </head>
 <body>
 	<div id="ui">
 		<button id="hostBtn">Host</button>
 		<button id="joinBtn">Join</button>
-		<input type="text", id="joinIdInput" placeholder="Enter Room ID">
-		<p id="status">Waiting for action... host or join a room</p>
+		<input type="text" id="joinIdInput" placeholder="Enter Room ID">
+		<p id="status"></p>
 	</div>
 </body>
+</html>
